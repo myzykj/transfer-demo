@@ -1,0 +1,10 @@
+{
+  "name": "ERC-20 Transfer DApp",
+  "description": "A DApp for transferring ERC-20 tokens with Safe Wallet support",
+  "iconPath": "vite.svg",
+  "networks": [1, 5, 11155111, 137, 56, 100],
+  "providedBy": {
+    "name": "Transfer Demo",
+    "url": "https://transfer-demo.com"
+  }
+}
